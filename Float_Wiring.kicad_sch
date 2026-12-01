@@ -3206,16 +3206,6 @@
 		)
 		(uuid "84c7df84-25df-403c-a65b-9ad6b1f5a420")
 	)
-	(wire
-		(pts
-			(xy 53.34 123.19) (xy 53.34 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "882b1fc4-9ec9-481e-855d-914b676716da")
-	)
 	(label "photoTPin"
 		(at 25.4 71.12 0)
 		(effects
@@ -3235,6 +3225,16 @@
 			(justify left bottom)
 		)
 		(uuid "07012a6b-9fa7-4d23-8630-f76b79afb3ea")
+	)
+	(label "output5V"
+		(at 53.34 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a32894f-e241-46e2-bdf9-8ef9be0cb6a5")
 	)
 	(label "actuatorBlackPin"
 		(at 113.03 83.82 180)
@@ -3365,16 +3365,6 @@
 			(justify right bottom)
 		)
 		(uuid "431d3077-2194-4b21-996b-151d0ee1231e")
-	)
-	(label "output5V"
-		(at 53.34 123.19 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "467fbf37-4fc5-4406-bedd-a6f9beeec41d")
 	)
 	(label "depthPin"
 		(at 62.23 50.8 0)
