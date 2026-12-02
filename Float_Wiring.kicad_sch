@@ -3193,8 +3193,96 @@
 		)
 	)
 	(no_connect
+		(at 53.34 85.09)
+		(uuid "05d6a6cc-9ea2-439c-98db-7ba0263d6c37")
+	)
+	(no_connect
+		(at 53.34 113.03)
+		(uuid "08a581c9-532c-4b83-b04c-ebdcbae10175")
+	)
+	(no_connect
+		(at 132.08 88.9)
+		(uuid "128de23b-10e4-4e45-a1c6-ae61a81ec206")
+	)
+	(no_connect
+		(at 67.31 92.71)
+		(uuid "13ee9d1b-1d88-4cf3-b80c-98da2efc08e7")
+	)
+	(no_connect
+		(at 67.31 107.95)
+		(uuid "17851eeb-9c97-423c-8b7d-c8addf7794c7")
+	)
+	(no_connect
+		(at 119.38 86.36)
+		(uuid "21df482e-269a-4802-ae1d-5980e3cfe5d2")
+	)
+	(no_connect
+		(at 67.31 102.87)
+		(uuid "2386206c-041b-47ee-8fbf-3bdc7bef0b2d")
+	)
+	(no_connect
+		(at 67.31 85.09)
+		(uuid "2a3affc3-9afc-48e2-9c99-44e65b310e75")
+	)
+	(no_connect
+		(at 119.38 88.9)
+		(uuid "41b92889-45ee-4c0f-8b04-6f87a36f9e50")
+	)
+	(no_connect
+		(at 67.31 97.79)
+		(uuid "5e230068-2126-47d4-8b9c-999ef2e3b3ed")
+	)
+	(no_connect
+		(at 67.31 105.41)
+		(uuid "5efdef54-ce2b-4f10-a64d-47478056d5c7")
+	)
+	(no_connect
+		(at 53.34 115.57)
+		(uuid "5f81df0d-1315-4e02-8439-0697a802bd93")
+	)
+	(no_connect
+		(at 67.31 100.33)
+		(uuid "708c040a-ec33-40eb-a061-4128544225e8")
+	)
+	(no_connect
+		(at 67.31 90.17)
+		(uuid "7ff8931c-c4c9-410f-8b98-862560bb1964")
+	)
+	(no_connect
+		(at 67.31 87.63)
+		(uuid "87652491-aeb1-4d8a-bdde-7074d1d0eeb9")
+	)
+	(no_connect
 		(at 24.13 -19.05)
 		(uuid "8941af54-e6e5-4ac2-9dfd-d4980f8d5b5b")
+	)
+	(no_connect
+		(at 67.31 95.25)
+		(uuid "92345b88-ea49-40ab-bc40-2587f17e1da3")
+	)
+	(no_connect
+		(at 132.08 83.82)
+		(uuid "b91785e7-a580-4654-8233-b83682d9c07f")
+	)
+	(no_connect
+		(at 67.31 113.03)
+		(uuid "bc38823f-a579-4399-8791-33cbe89287db")
+	)
+	(no_connect
+		(at 53.34 100.33)
+		(uuid "d4b18070-a8b2-43a4-9dd9-b2868e1f2b7e")
+	)
+	(no_connect
+		(at 67.31 115.57)
+		(uuid "e544e2fc-d023-4f64-a19e-e8cb329b1b8f")
+	)
+	(no_connect
+		(at 67.31 110.49)
+		(uuid "ec3fee6e-9698-49a1-8506-12f39b6de5b6")
+	)
+	(no_connect
+		(at 132.08 86.36)
+		(uuid "fa791c3f-7be9-4992-ba65-17a9b08edb7c")
 	)
 	(wire
 		(pts
