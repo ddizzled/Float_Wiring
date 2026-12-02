@@ -14,41 +14,37 @@
 			(on_board yes)
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "F"
-				(at -2.54 5.08 0)
+			(property "Reference" "F1"
+				(at 0 8.89 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
 			(property "Value" "3568"
-				(at -2.54 -5.08 0)
+				(at 0 6.35 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify left bottom)
 				)
 			)
-			(property "Footprint" "3568:FUSE_3568"
-				(at 0 0 0)
+			(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
+				(at 1.27 -4.826 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
 					)
-					(justify bottom)
 				)
 			)
-			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -72,7 +68,7 @@
 					(justify bottom)
 				)
 			)
-			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+			(property "DATASHEET_URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -84,7 +80,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MANUFACTURER" "Keystone Electronics"
+			(property "MANUFACTURER" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -96,7 +92,7 @@
 					(justify bottom)
 				)
 			)
-			(property "MAXIMUM_PACKAGE_HEIGHT" "7.37 mm"
+			(property "MAXIMUM_PACKAGE_HEIGHT" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -120,7 +116,7 @@
 					(justify bottom)
 				)
 			)
-			(property "PARTREV" "C"
+			(property "PARTREV" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -132,7 +128,7 @@
 					(justify bottom)
 				)
 			)
-			(property "Package" "NON STANDARD Keystone"
+			(property "Package" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -144,7 +140,7 @@
 					(justify bottom)
 				)
 			)
-			(property "SOURCE_URL" "https://www.snapeda.com/parts/3568/Keystone/view-part/"
+			(property "SOURCE_URL" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -156,7 +152,7 @@
 					(justify bottom)
 				)
 			)
-			(property "STANDARD" "Manufacturer Recommendations"
+			(property "STANDARD" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -246,44 +242,6 @@
 						)
 					)
 					(number "2"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -7.62 0 0)
-					(length 2.54)
-					(hide yes)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 0 180)
-					(length 2.54)
-					(hide yes)
-					(name ""
-						(effects
-							(font
-								(size 1.016 1.016)
-							)
-						)
-					)
-					(number "4"
 						(effects
 							(font
 								(size 1.016 1.016)
@@ -3070,8 +3028,114 @@
 		)
 	)
 	(no_connect
+		(at 208.28 124.46)
+		(uuid "0e211466-a199-40f7-a3be-090b18d55524")
+	)
+	(no_connect
+		(at 208.28 132.08)
+		(uuid "13165b23-5738-4fc0-873b-f9b14aea865b")
+	)
+	(no_connect
+		(at 195.58 90.17)
+		(uuid "13305dbd-e543-49f8-8bbe-49e648d7a548")
+	)
+	(no_connect
+		(at 195.58 85.09)
+		(uuid "1f1d28bd-4188-4eb1-8722-32fc5b269ba6")
+	)
+	(no_connect
+		(at 208.28 129.54)
+		(uuid "38c99733-1b41-4cb8-8ab0-baf7f63dbe4b")
+	)
+	(no_connect
+		(at 194.31 114.3)
+		(uuid "40bf5b61-9699-4f76-bc1c-1e533f70d96f")
+	)
+	(no_connect
+		(at 208.28 90.17)
+		(uuid "4cdb09c8-8ed9-469a-89fe-3bd30d9b434a")
+	)
+	(no_connect
+		(at 195.58 92.71)
+		(uuid "4ea2b151-046a-4038-a734-7be5f644b3cd")
+	)
+	(no_connect
+		(at 195.58 87.63)
+		(uuid "590ab819-fbc9-4a6a-9f9e-5ebed9971995")
+	)
+	(no_connect
+		(at 194.31 129.54)
+		(uuid "6c2bb6aa-da54-41cf-acde-835091936ffb")
+	)
+	(no_connect
+		(at 208.28 134.62)
+		(uuid "74da210a-6987-47d8-b59c-5cc922a7e608")
+	)
+	(no_connect
+		(at 208.28 139.7)
+		(uuid "753e60b8-4e09-45d8-8ee4-ef1882cc78ba")
+	)
+	(no_connect
+		(at 208.28 116.84)
+		(uuid "7659c065-3a7c-4cd7-b8d2-fb0a2cd6589c")
+	)
+	(no_connect
+		(at 208.28 142.24)
+		(uuid "76b9ffd3-03ea-467f-9ed3-acb3374204c6")
+	)
+	(no_connect
+		(at 208.28 114.3)
+		(uuid "77b2dc47-69d7-44d2-a625-16ff48a17ac5")
+	)
+	(no_connect
+		(at 208.28 127)
+		(uuid "7f086004-b831-468e-8ba1-288138d801ec")
+	)
+	(no_connect
 		(at 24.13 -19.05)
 		(uuid "8941af54-e6e5-4ac2-9dfd-d4980f8d5b5b")
+	)
+	(no_connect
+		(at 208.28 121.92)
+		(uuid "90779663-1c2e-4676-9c61-886f76c22f63")
+	)
+	(no_connect
+		(at 208.28 144.78)
+		(uuid "9b032ada-386c-476c-85a7-72ea1b337b56")
+	)
+	(no_connect
+		(at 194.31 142.24)
+		(uuid "9c871d34-1db1-42a0-9ce2-abb77de37e81")
+	)
+	(no_connect
+		(at 194.31 144.78)
+		(uuid "c91095f9-acf2-4080-a178-a94ee375cfd3")
+	)
+	(no_connect
+		(at 208.28 119.38)
+		(uuid "d99419be-f507-46e1-8fa9-2053fb60b5ab")
+	)
+	(no_connect
+		(at 208.28 92.71)
+		(uuid "dc258e25-5698-4b93-a71b-de7df40aeea0")
+	)
+	(no_connect
+		(at 208.28 137.16)
+		(uuid "de1bc220-b394-4ba9-9ea5-06733d8e4ab7")
+	)
+	(no_connect
+		(at 208.28 87.63)
+		(uuid "e1ad1747-b806-4000-b936-53cdf74ab736")
+	)
+	(wire
+		(pts
+			(xy 208.28 151.13) (xy 208.28 149.86)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "24b3fc78-f82f-462d-8607-e7f94d1f391a")
 	)
 	(wire
 		(pts
@@ -3085,7 +3149,7 @@
 	)
 	(wire
 		(pts
-			(xy 204.47 149.86) (xy 208.28 149.86)
+			(xy 209.55 151.13) (xy 208.28 151.13)
 		)
 		(stroke
 			(width 0)
@@ -3102,26 +3166,6 @@
 			(type default)
 		)
 		(uuid "84c7df84-25df-403c-a65b-9ad6b1f5a420")
-	)
-	(wire
-		(pts
-			(xy 198.12 76.2) (xy 195.58 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "85126d5b-0707-49cf-af6f-637b9c270ea1")
-	)
-	(wire
-		(pts
-			(xy 194.31 152.4) (xy 194.31 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "882b1fc4-9ec9-481e-855d-914b676716da")
 	)
 	(wire
 		(pts
@@ -3294,7 +3338,7 @@
 		(uuid "431d3077-2194-4b21-996b-151d0ee1231e")
 	)
 	(label "output5V"
-		(at 194.31 152.4 0)
+		(at 194.31 149.86 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3344,7 +3388,7 @@
 		(uuid "6c7163cf-ada6-4b31-bdcb-f8a325ebcb88")
 	)
 	(label "3v3Pin"
-		(at 198.12 76.2 0)
+		(at 208.28 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3354,12 +3398,12 @@
 		(uuid "7b528c32-56d1-4ab9-a9c2-e621d0be0712")
 	)
 	(label "motorAIn2"
-		(at 224.79 77.47 180)
+		(at 195.58 77.47 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "7e6339c7-e05f-4eae-bb2f-c981ceda3052")
 	)
@@ -3484,12 +3528,12 @@
 		(uuid "afaa9bb7-05ee-419b-9bf2-9edba96be93e")
 	)
 	(label "motorAIn1"
-		(at 224.79 80.01 180)
+		(at 195.58 80.01 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "bdf57f98-f17a-4b06-b4b8-f450a8f75f89")
 	)
@@ -3514,7 +3558,7 @@
 		(uuid "c3078bf3-a213-4f0f-8037-80635d82e5af")
 	)
 	(label "3v3Pin"
-		(at 204.47 149.86 180)
+		(at 209.55 151.13 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3574,12 +3618,12 @@
 		(uuid "cd41ca27-100b-4c83-bf1d-95d811c7a5cf")
 	)
 	(label "pwmPin"
-		(at 228.6 82.55 180)
+		(at 195.58 74.93 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
 		(uuid "dbeccf54-1121-4814-b85c-d0879635b8e8")
 	)
@@ -4359,7 +4403,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "45c7ba2f-ba2d-43ce-b69e-0cb62c9231dd")
-		(property "Reference" "J1"
+		(property "Reference" "J12"
 			(at 213.106 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4459,86 +4503,7 @@
 		(instances
 			(project "Float_Wiring"
 				(path "/8ef45ae2-74aa-445e-872e-cb7dd569bcef"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 195.58 80.01 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "54384745-f1eb-4e30-8800-660d18bdfcdf")
-		(property "Reference" "#PWR03"
-			(at 201.93 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 183.642 79.756 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 195.58 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 195.58 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 195.58 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ff09b88-8839-40d4-928e-7fe1173c5a6e")
-		)
-		(instances
-			(project "Float_Wiring"
-				(path "/8ef45ae2-74aa-445e-872e-cb7dd569bcef"
-					(reference "#PWR03")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -5055,7 +5020,7 @@
 				)
 			)
 		)
-		(property "Footprint" "3568:FUSE_3568"
+		(property "Footprint" "Fuse:Fuseholder_Blade_Mini_Keystone_3568"
 			(at 260.35 35.306 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5065,7 +5030,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+		(property "Datasheet" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5089,7 +5054,7 @@
 				(justify bottom)
 			)
 		)
-		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/3568_Keystone_Electronics.pdf"
+		(property "DATASHEET_URL" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5101,7 +5066,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MANUFACTURER" "Keystone Electronics"
+		(property "MANUFACTURER" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5113,7 +5078,7 @@
 				(justify bottom)
 			)
 		)
-		(property "MAXIMUM_PACKAGE_HEIGHT" "7.37 mm"
+		(property "MAXIMUM_PACKAGE_HEIGHT" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5137,7 +5102,7 @@
 				(justify bottom)
 			)
 		)
-		(property "PARTREV" "C"
+		(property "PARTREV" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5149,7 +5114,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Package" "NON STANDARD Keystone"
+		(property "Package" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5161,7 +5126,7 @@
 				(justify bottom)
 			)
 		)
-		(property "SOURCE_URL" "https://www.snapeda.com/parts/3568/Keystone/view-part/"
+		(property "SOURCE_URL" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5173,7 +5138,7 @@
 				(justify bottom)
 			)
 		)
-		(property "STANDARD" "Manufacturer Recommendations"
+		(property "STANDARD" ""
 			(at 259.08 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5184,12 +5149,6 @@
 				)
 				(justify bottom)
 			)
-		)
-		(pin "4"
-			(uuid "89865d31-2447-4462-89a8-6ba67e587874")
-		)
-		(pin "3"
-			(uuid "69ad38e5-761a-431a-97d9-f43a63559bc6")
 		)
 		(pin "2"
 			(uuid "08b07a39-1d18-4b49-8563-3adaf5de85b7")
@@ -6051,85 +6010,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 208.28 77.47 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e37208ac-5b6f-49e9-afb0-ac4c38a64e37")
-		(property "Reference" "#PWR01"
-			(at 201.93 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 204.47 77.4699 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" ""
-			(at 208.28 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 208.28 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 208.28 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e7b3eedc-8526-412c-8663-fc207a8767ce")
-		)
-		(instances
-			(project "Float_Wiring"
-				(path "/8ef45ae2-74aa-445e-872e-cb7dd569bcef"
-					(reference "#PWR01")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector:Conn_01x01_Pin")
 		(at 184.15 38.1 0)
 		(unit 1)
@@ -6201,6 +6081,84 @@
 			(project "Float_Wiring"
 				(path "/8ef45ae2-74aa-445e-872e-cb7dd569bcef"
 					(reference "J7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 208.28 80.01 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe87ff16-17b0-486e-9960-25ad3f677ff5")
+		(property "Reference" "#PWR01"
+			(at 201.93 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 204.47 80.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 208.28 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 208.28 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 208.28 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0b5ed787-12dd-4531-bf94-7623fb5f6f1b")
+		)
+		(instances
+			(project "Float_Wiring"
+				(path "/8ef45ae2-74aa-445e-872e-cb7dd569bcef"
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
