@@ -3236,16 +3236,6 @@
 		)
 		(uuid "0a32894f-e241-46e2-bdf9-8ef9be0cb6a5")
 	)
-	(label "actuatorBlackPin"
-		(at 113.03 83.82 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "0a71314a-6555-4127-8931-619e1ced7d11")
-	)
 	(label "output5V"
 		(at 62.23 45.72 0)
 		(effects
@@ -3326,6 +3316,16 @@
 		)
 		(uuid "2780bcf2-c9ec-405e-b4fc-712e400c9913")
 	)
+	(label "pwmPin"
+		(at 132.08 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2d0832db-5ea6-424c-aeeb-4b98c674ac26")
+	)
 	(label "motorAIn1"
 		(at 53.34 105.41 0)
 		(effects
@@ -3355,16 +3355,6 @@
 			(justify left bottom)
 		)
 		(uuid "4022ba8d-baa5-4bae-885f-064b59421d16")
-	)
-	(label "actuatorRedPin"
-		(at 113.03 81.28 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "431d3077-2194-4b21-996b-151d0ee1231e")
 	)
 	(label "depthPin"
 		(at 62.23 50.8 0)
@@ -3417,16 +3407,6 @@
 		(uuid "7b528c32-56d1-4ab9-a9c2-e621d0be0712")
 	)
 	(label "motorAIn2"
-		(at 148.59 76.2 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "7e6339c7-e05f-4eae-bb2f-c981ceda3052")
-	)
-	(label "motorAIn2"
 		(at 53.34 102.87 0)
 		(effects
 			(font
@@ -3455,6 +3435,16 @@
 			(justify left bottom)
 		)
 		(uuid "86ba4cc2-bfac-43a9-bfd9-13d512175c37")
+	)
+	(label "actuatorBlackPin"
+		(at 119.38 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8ffddf33-19ba-4c83-9310-c57fdcf95713")
 	)
 	(label "thermistorPin"
 		(at 24.13 115.57 0)
@@ -3546,15 +3536,15 @@
 		)
 		(uuid "afaa9bb7-05ee-419b-9bf2-9edba96be93e")
 	)
-	(label "motorAIn1"
-		(at 148.59 78.74 180)
+	(label "motorAIn2"
+		(at 132.08 76.2 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left bottom)
 		)
-		(uuid "bdf57f98-f17a-4b06-b4b8-f450a8f75f89")
+		(uuid "be341f09-fb90-4cbd-a890-66084ae307df")
 	)
 	(label "output5V"
 		(at 147.32 43.18 0)
@@ -3606,6 +3596,16 @@
 		)
 		(uuid "c46a309d-32b8-4c96-bf1b-ddc7d1fdad54")
 	)
+	(label "motorAIn1"
+		(at 132.08 78.74 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c609bed4-e80b-4e92-9f68-1f483efd128e")
+	)
 	(label "ESP-32"
 		(at 57.15 73.66 0)
 		(effects
@@ -3615,6 +3615,16 @@
 			(justify left bottom)
 		)
 		(uuid "c6dfcaf8-b30f-47e4-813e-e619341bbe35")
+	)
+	(label "actuatorRedPin"
+		(at 119.38 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c8b270e6-c73d-4885-89bd-b88cbd2fc471")
 	)
 	(label "thermistorPin"
 		(at 53.34 97.79 0)
@@ -3635,16 +3645,6 @@
 			(justify left bottom)
 		)
 		(uuid "cd41ca27-100b-4c83-bf1d-95d811c7a5cf")
-	)
-	(label "pwmPin"
-		(at 147.32 73.66 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "dbeccf54-1121-4814-b85c-d0879635b8e8")
 	)
 	(label "output12V"
 		(at 99.06 21.59 0)
