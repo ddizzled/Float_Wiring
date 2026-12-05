@@ -5534,9 +5534,8 @@
 				)
 			)
 		)
-		(property "Footprint" "AKEYSRC_Buck:AKEYSRC_B0GYJDP96Q_5V"
+		(property "Footprint" "buck converter:AKEYSRC_B0GYJDP96Q_5V"
 			(at 203.2 26.67 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
