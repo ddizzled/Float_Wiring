@@ -3150,16 +3150,6 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 118.11) (xy 148.59 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2d6d0e40-7bfb-4191-9844-7932564eb723")
-	)
-	(wire
-		(pts
 			(xy 209.55 151.13) (xy 208.28 151.13)
 		)
 		(stroke
@@ -3268,16 +3258,6 @@
 		)
 		(uuid "1552847f-a9e6-43d3-9242-02e48e925bcf")
 	)
-	(label "potPin"
-		(at 138.43 118.11 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "18fc40f5-4344-412b-bec6-127ca7a9355b")
-	)
 	(label "pwmPin"
 		(at 194.31 137.16 0)
 		(effects
@@ -3359,14 +3339,14 @@
 		(uuid "50173bd4-351b-4233-98d0-89982b7bcfc2")
 	)
 	(label "actuatorBlackPin"
-		(at 148.59 123.19 180)
+		(at 148.59 118.11 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify right bottom)
 		)
-		(uuid "5aa0a0b7-1211-467f-ac27-99f1c42992fc")
+		(uuid "5684a919-32b2-48d2-910f-5095ca28aaed")
 	)
 	(label "TB6612FNG"
 		(at 196.85 67.31 0)
@@ -3458,6 +3438,16 @@
 		)
 		(uuid "93564cc3-abaf-48b1-b5fc-200e1b2b6b30")
 	)
+	(label "3v3Pin"
+		(at 148.59 123.19 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "986619a4-3a07-4625-b855-bafe32574cda")
+	)
 	(label "thermistorPin"
 		(at 25.4 114.3 0)
 		(effects
@@ -3528,6 +3518,26 @@
 		)
 		(uuid "afaa9bb7-05ee-419b-9bf2-9edba96be93e")
 	)
+	(label "potPin"
+		(at 148.59 125.73 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b08774d5-23a6-4dc9-be2a-6c10c71eaaee")
+	)
+	(label "actuatorRedPin"
+		(at 148.59 120.65 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b23fd88c-d02f-43e0-b573-667222deb37c")
+	)
 	(label "motorAIn1"
 		(at 195.58 80.01 0)
 		(effects
@@ -3578,16 +3588,6 @@
 		)
 		(uuid "c3a64bab-bff5-4e85-916f-65cba00efa6d")
 	)
-	(label "3v3Pin"
-		(at 148.59 125.73 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "c46a309d-32b8-4c96-bf1b-ddc7d1fdad54")
-	)
 	(label "ESP-32"
 		(at 198.12 102.87 0)
 		(effects
@@ -3637,16 +3637,6 @@
 			(justify left bottom)
 		)
 		(uuid "e0b47fbb-c0ce-4630-8012-993224974ba2")
-	)
-	(label "actuatorRedPin"
-		(at 148.59 120.65 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "e2927cd8-50f5-4bbf-8770-8e6995166849")
 	)
 	(label "photoTPin"
 		(at 194.31 119.38 0)
@@ -4247,8 +4237,8 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "2d33560c-f0f0-43d9-b159-8b9dc42f388f")
-		(property "Reference" "#PWR06"
+		(uuid "3d3b7425-8bcf-429a-900a-71ce106d4d42")
+		(property "Reference" "#PWR03"
 			(at 142.24 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -4304,12 +4294,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "ffe65d8a-827a-4b06-843d-b933537195e3")
+			(uuid "9071aa98-62dc-4ba9-b2c9-3527cd95d5b2")
 		)
 		(instances
 			(project "Float_Wiring"
 				(path "/8ef45ae2-74aa-445e-872e-cb7dd569bcef"
-					(reference "#PWR06")
+					(reference "#PWR03")
 					(unit 1)
 				)
 			)
