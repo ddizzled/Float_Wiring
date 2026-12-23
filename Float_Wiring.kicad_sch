@@ -3075,8 +3075,12 @@
 		(uuid "590ab819-fbc9-4a6a-9f9e-5ebed9971995")
 	)
 	(no_connect
-		(at 194.31 129.54)
-		(uuid "6c2bb6aa-da54-41cf-acde-835091936ffb")
+		(at 208.28 127)
+		(uuid "5f53b32e-d142-4a46-870f-36d7576aaf5f")
+	)
+	(no_connect
+		(at 194.31 137.16)
+		(uuid "6d472640-1d93-4b98-ad67-ccd2df4d5b62")
 	)
 	(no_connect
 		(at 208.28 134.62)
@@ -3097,10 +3101,6 @@
 	(no_connect
 		(at 208.28 114.3)
 		(uuid "77b2dc47-69d7-44d2-a625-16ff48a17ac5")
-	)
-	(no_connect
-		(at 208.28 127)
-		(uuid "7f086004-b831-468e-8ba1-288138d801ec")
 	)
 	(no_connect
 		(at 24.13 -19.05)
@@ -3137,26 +3137,6 @@
 	(no_connect
 		(at 208.28 87.63)
 		(uuid "e1ad1747-b806-4000-b936-53cdf74ab736")
-	)
-	(wire
-		(pts
-			(xy 208.28 151.13) (xy 208.28 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "24b3fc78-f82f-462d-8607-e7f94d1f391a")
-	)
-	(wire
-		(pts
-			(xy 209.55 151.13) (xy 208.28 151.13)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3859c836-b3ea-4510-814e-2c27adf8914a")
 	)
 	(wire
 		(pts
@@ -3257,16 +3237,6 @@
 			(justify left bottom)
 		)
 		(uuid "1552847f-a9e6-43d3-9242-02e48e925bcf")
-	)
-	(label "pwmPin"
-		(at 194.31 137.16 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1e193d7e-dc3d-41cf-8f20-a9cae1b5bcc1")
 	)
 	(label "output12VFused"
 		(at 266.7 30.48 0)
@@ -3458,16 +3428,6 @@
 		)
 		(uuid "a1046f56-c5e7-451d-b9a8-5e2ba320da5f")
 	)
-	(label "potPin"
-		(at 194.31 124.46 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "a27c31e5-5ddc-423e-841e-710dc4b613c0")
-	)
 	(label "output12VFused"
 		(at 191.77 24.13 180)
 		(effects
@@ -3538,6 +3498,16 @@
 		)
 		(uuid "b23fd88c-d02f-43e0-b573-667222deb37c")
 	)
+	(label "potPin"
+		(at 194.31 129.54 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba6debd3-b94d-4490-82c3-270519fd2866")
+	)
 	(label "motorAIn1"
 		(at 195.58 80.01 0)
 		(effects
@@ -3569,7 +3539,7 @@
 		(uuid "c3078bf3-a213-4f0f-8037-80635d82e5af")
 	)
 	(label "3v3Pin"
-		(at 209.55 151.13 180)
+		(at 208.28 149.86 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3617,6 +3587,16 @@
 			(justify left bottom)
 		)
 		(uuid "cd41ca27-100b-4c83-bf1d-95d811c7a5cf")
+	)
+	(label "pwmPin"
+		(at 194.31 124.46 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "d9b06424-1f1d-4487-b86f-fe4c68043228")
 	)
 	(label "pwmPin"
 		(at 195.58 74.93 0)
