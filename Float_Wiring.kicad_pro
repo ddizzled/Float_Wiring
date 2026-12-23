@@ -576,7 +576,7 @@
     "last_paths": {
       "idf": "",
       "netlist": "",
-      "plot": "../Kicad Gerber and Drill Files 3/",
+      "plot": "Kicad Gerber and Drill Files 3/",
       "specctra_dsn": "",
       "step": "",
       "vrml": ""

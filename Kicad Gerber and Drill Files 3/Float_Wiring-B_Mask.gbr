@@ -1,12 +1,12 @@
 %TF.GenerationSoftware,KiCad,Pcbnew,10.0.4*%
-%TF.CreationDate,2026-12-23T08:21:51-08:00*%
+%TF.CreationDate,2026-12-23T10:28:40-08:00*%
 %TF.ProjectId,Float_Wiring,466c6f61-745f-4576-9972-696e672e6b69,rev?*%
 %TF.SameCoordinates,Original*%
 %TF.FileFunction,Soldermask,Bot*%
 %TF.FilePolarity,Negative*%
 %FSLAX46Y46*%
 G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
-G04 Created by KiCad (PCBNEW 10.0.4) date 2026-12-23 08:21:51*
+G04 Created by KiCad (PCBNEW 10.0.4) date 2026-12-23 10:28:40*
 %MOMM*%
 %LPD*%
 G01*
@@ -52,7 +52,7 @@ X120500000Y-78740000D03*
 X120500000Y-81280000D03*
 %TD*%
 D13*
-%TO.C,REF\u002A\u002A*%
+%TO.C,H3*%
 X93400000Y-139600000D03*
 %TD*%
 D11*
@@ -77,7 +77,7 @@ X135000000Y-65960000D03*
 X135000000Y-63420000D03*
 %TD*%
 D13*
-%TO.C,REF\u002A\u002A*%
+%TO.C,H4*%
 X137000000Y-139600000D03*
 %TD*%
 D14*
@@ -156,10 +156,10 @@ X133380000Y-107020000D03*
 X133380000Y-109560000D03*
 %TD*%
 D13*
-%TO.C,REF\u002A\u002A*%
+%TO.C,H1*%
 X137000000Y-19000000D03*
 %TD*%
-%TO.C,REF\u002A\u002A*%
+%TO.C,H2*%
 X93400000Y-19200000D03*
 %TD*%
 D10*
